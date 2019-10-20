@@ -1,3 +1,6 @@
+<!DOCTYPE html>
+<body>
+
 ### **Name**: Sai Sampath Kumar Raigiri
 
 ### **Class Id**: 32
@@ -47,7 +50,8 @@ Below picture represents the installation of Android Studio Successfully
 
 ### Home Page Output:
 
-<img src="https://github.com/saisampathkumar/Web-Cloud-MobileApp/blob/master/ICP2-1/Documentation/Screenshot_1571533518.png" style="width: 250px; height:550">
+<img 
+src="https://github.com/saisampathkumar/Web-Cloud-MobileApp/blob/master/ICP2-1/Documentation/Screenshot_1571533518.png" style="width: 450px; height:500">
 
 ### SignUp Page:
 
@@ -58,3 +62,6 @@ Below picture represents the installation of Android Studio Successfully
 ### SignUp Page Output:
 
 ![](https://github.com/saisampathkumar/Web-Cloud-MobileApp/blob/master/ICP2-1/Documentation/Screenshot_1571533563.png)
+
+</body>
+</html>
